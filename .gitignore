@@ -1,0 +1,15 @@
+node_modules/
+dist/
+/vendor/obscura/*.exe
+/vendor/obscura/*.dll
+*.sqlite*
+.env
+.env.*
+!.env.example
+/codex-live-*/
+/desktop-test-*/
+/portable-test-*/
+/studio-test-*/
+/terminal-test-*/
+/update-test-*/
+
